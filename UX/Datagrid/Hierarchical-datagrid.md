@@ -11,12 +11,10 @@ so, from Clarity’s early explorations and discussions on the topic, we hoped w
 
 ## Accessibility issues
 There’s no good pattern for a row added in the middle of a table that’s not really a row but a child of a parent table-row. it raises questions about managing keyboard navigation and also how to alert screen-readers that this vestigial row has just appeared. We haven’t even made our grids support the most basic functionality of arrow key navigation between cells. That needs to be in place first before you put something interactive and complex, like another grid inside a cell. ARIA provides a way to provide nested focus managements contexts, but the basic arrow key navigation between cells needs to be in place first.
-
-
-we answered many of these questions in the detail pane by treating the detail pane as a “modal”. but that wouldn’t work for hierarchical datagrids because modals trap focus and people who request hierarchical datagrid aren’t wanting it to act like a modal
+ 
 
 
 ## Alternative options 
-* Expandable rows are good at keeping the context of the content between rows and showing some additional data to support it.
-* Master-detail pattern or ideally navigating to a dedicated details page for
-a particular row.
+* [Expandable datagrid](https://clarity.design/documentation/datagrid/expandable-rows)are good at keeping the context of the content between rows and showing some additional data to support it.
+* [Detail pane](https://clarity.design/documentation/datagrid/detail-pane) by treating the detail pane as a “modal”. but that wouldn’t work for hierarchical datagrids because modals trap focus and people who request hierarchical datagrid aren’t wanting it to act like a modal
+* Ideally navigating to a dedicated details page for a particular row.
