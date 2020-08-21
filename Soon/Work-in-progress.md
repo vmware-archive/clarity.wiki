@@ -7,31 +7,32 @@ ZenHub Board: https://app.zenhub.com/workspace/o/vmware/clarity/boards?repos=695
 ## Design
 Item|Status|ETA
 ----|----|----
-Website design improvements|In Progress|Spring 2020 (4.0)
+Website design improvements|In Progress|Unknown
 
 ## Engineering
 Item|Status|ETA
 ----|----|----
-[Generic Form Containers](https://github.com/vmware/clarity/issues/2886)|Complete|Spring 2020
-[Design Tokens (@clr/core)](https://github.com/vmware/clarity/issues/4116)|Complete|Spring 2020
-[Modals for @clr/core](https://github.com/vmware/clarity/issues/3953)|Complete|Spring 2020
-[Reordering datagrid columns](https://github.com/vmware/clarity/issues/1771)|In Review|Spring 2020
-[Combobox component](https://github.com/vmware/clarity/issues/248)|In Review|Spring 2020
-Forms (@clr/core)|In Progress|Fall 2020
-[Input Groups](https://github.com/vmware/clarity/issues/3778)|In Progress|Spring 2020
-Stepper Enhancements|In Queue|Spring 2020 (4.0)
+[Combobox component](https://github.com/vmware/clarity/issues/248)|Complete|Spring 2020 (4.0)
+Forms (@clr/core)|Complete|Spring 2020 (4.0)
+Circular progress (@clr/core)|Complete|Winter 2020 (5.0)
+Accordion (@clr/core)|In Progress|Winter 2020 (5.0)
+Dark theme (@clr/core)|In Queue|Winter 2020 (5.0)
+Vertical nav (@clr/core)|In Queue|Winter 2020 (5.0)
+Pagination component (@clr/core)|In Queue|Winter 2020 (5.0)
+Dropdowns (@clr/core)|In Queue|Unknown
 Migrate @clr/core treeshakeable icons to @clr/angular|In Queue|Winter 2020 (5.0)
+[Reordering datagrid columns](https://github.com/vmware/clarity/issues/1771)|Blocked|Unknown
 [Pin the first column in datagrid](https://github.com/vmware/clarity/issues/1586)|Blocked|Unknown
 
 ## Documentation
 Item|Status|ETA
 ----|----|----
-Website improvements|In Progress|2020
+Website improvements|In Progress|Unknown
 
 ## Next Up
 Item|Type|Estimated Start
 ----|----|----
-3.0 Release|Development|Feb 2020
+TBD|TBD|TBD
 
 ## Notes About Works In Progress
 
