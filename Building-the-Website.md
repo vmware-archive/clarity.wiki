@@ -16,17 +16,6 @@ npm run website:start
 yarn run angular:website:serve
 ```
 
-### Local prerendering (v2.0)
-
-If you'd like to preview the website after it has been prerendered, you can do this by running the following command, which will run the build and start a local server at http://localhost:3000.
-
-```bash
-npm run website:prerender
-npm run website:preview
-```
-
-Since this is quite slow, you typically want to do this only when necessary. Also, there is no way to watch for changes and rebuild, since it takes so long to prerender, so if you make changes you'll have to use `npm run website:prerender` command again to refresh the assets.
-
 # Downloadable assets
 
 Any large assets, such as icon zips and Sketch files are meant to be kept in the https://github.com/vmware/clarity-assets repository. The website links to these files directly to spare the complexity of hosting these files in our main repository project.
