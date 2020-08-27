@@ -4,15 +4,21 @@ _For how to deploy historical versions to GitHub pages visit https://github.com/
 
 # Previewing locally
 
-The website is part of the project, inside of `src/website`. As part of your development, you can preview the website at any time by running the following and previewing it at http://localhost:4200. 
+The website is part of the project, inside of `src/website` (pre-v4) and `packages/angular/projects/website` (v4). As part of your development, you can preview the website at any time by running the following and previewing it at http://localhost:4200. 
 
+### Pre 4.0
 ```bash
 npm run website:start
 ```
 
-This does only a local preview, which does not include prerendering the application for SEO and speed.
+### 4.0 (from clarity folder)
+```bash
+yarn run angular:website:serve
+```
 
-### Local prerendering
+This only does a local preview, which does not include prerendering the application for SEO and speed.
+
+### Local prerendering (v2.0)
 
 If you'd like to preview the website after it has been prerendered, you can do this by running the following command, which will run the build and start a local server at http://localhost:3000.
 
@@ -33,26 +39,40 @@ For images that we use in our documentation, those remain in the `clarity` repos
 
 To add a new release, you need to update a few files and create a release template.
 
+### Pre 4.0
 * `src/website/src/releases/{MAJOR}/{VERSION}.html` - Add a new html file at this location with the release notes (usually easiest to copy an existing one and update it).
 * `src/website/src/releases/release-list.json` - If this release is the new latest version, update the `current` property at the top with the new version number. Then add a new object to `all` in the same format with a date, sketch file version, and the commit ID of the release commit.
 * `src/website/src/releases/release-template-stub.json` - Add a new line to this file with the version number and the file path to the HTML file.
 
+### 4.0
+* `packages/angular/projects/website/src/releases/{MAJOR}/{VERSION}.html` - Add a new html file at this location with the release notes (usually easiest to copy an existing one and update it).
+* `packages/angular/projects/website/src/releases/release-list.json` - If this release is the new latest version, update the `current` property at the top with the new version number. Then add a new object to `all` in the same format with a date, sketch file version, and the commit ID of the release commit.
+* `packages/angular/projects/website/src/releases/release-template-stub.json` - Add a new line to this file with the version number and the file path to the HTML file.
+
 # Versioning
 
+## v4
+To edit the v4 website or documentation use the [website](https://github.com/vmware/clarity/tree/v4/packages/angular/projects/website) folder on the v4 branch. Commits merged into the master branch will trigger an automatic deploy for Netlify.
+
 ## v3
-To edit the v3 website or documentation use the [website](https://github.com/vmware/clarity/tree/master/src/website) folder on the master branch. Commits merged into the master branch will trigger an automatic deploy for Netlify.
+To edit the v3 website or documentation use the [website](https://github.com/vmware/clarity/tree/v3/src/website) folder on the v3 branch. Commits merged into the v3 branch will trigger an automatic deploy for Netlify.
 
 ## v2
-To edit the v2 website or documentation use the [website](https://github.com/vmware/clarity/tree/master/src/website) folder on the v2 branch. Commits merged into the v2 branch will trigger an automatic deploy for Netlify.
+To edit the v2 website or documentation use the [website](https://github.com/vmware/clarity/tree/v2/src/website) folder on the v2 branch. Commits merged into the v2 branch will trigger an automatic deploy for Netlify.
 
 ## v1
 To edit the v1 documentation use the [website](https://github.com/vmware/clarity/tree/v1/src/website) folder on the v1 branch. Commits merged into the v1 branch will trigger an automatic deploy for Netlify.
 
 # Website scripts
 
-In our package.json file, there are a set of scripts that are all prefixed with `website`. This is what each of them does.
+In our package.json file, there are a set of scripts that are all prefixed with `website` (pre 4.0) or `angular:website` (in 4.0). This is what each of them does.
 
-## 3.0 and later
+## 4.0
+
+* `angular:website:build` - This runs the website build process, which includes a prod build of the website, a production build of the server, and compiles the server and prerender scripts.
+* `angular:website:serve` - This starts the local server for development, but also ensures you've built the news template first.
+
+## 3.0
 
 * `website:build` - This runs the website build process, which includes a prod build of the website, a production build of the server, and compiles the server and prerender scripts.
 * `website:start` - This starts the local server for development, but also ensures you've built the news template first.
