@@ -16,8 +16,6 @@ npm run website:start
 yarn run angular:website:serve
 ```
 
-This only does a local preview, which does not include prerendering the application for SEO and speed.
-
 ### Local prerendering (v2.0)
 
 If you'd like to preview the website after it has been prerendered, you can do this by running the following command, which will run the build and start a local server at http://localhost:3000.
