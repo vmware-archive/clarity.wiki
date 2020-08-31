@@ -13,8 +13,10 @@ npm run website:start
 
 ### 4.0 (from clarity folder)
 ```bash
+yarn run angular:website:build
 yarn run angular:website:serve
 ```
+Note that if you are on a clean fork or clone of the Clarity project, you may have to go down into `/clarity/packages/angular` and run `yarn run website:news`. 
 
 # Downloadable assets
 
