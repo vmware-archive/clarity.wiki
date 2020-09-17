@@ -4,35 +4,15 @@ You can see our full board by visiting the ZenHub page that shows what is in the
 
 ZenHub Board: https://app.zenhub.com/workspace/o/vmware/clarity/boards?repos=69590701
 
-## Design
+## Current Work In Progress
 Item|Status|ETA
 ----|----|----
-Website design improvements|In Progress|Unknown
-
-## Engineering
-Item|Status|ETA
-----|----|----
-[Combobox component](https://github.com/vmware/clarity/issues/248)|Complete|Spring 2020 (4.0)
-Forms (@clr/core)|Complete|Spring 2020 (4.0)
 Circular progress (@clr/core)|Complete|Winter 2020 (5.0)
 Accordion (@clr/core)|In Progress|Winter 2020 (5.0)
-Dark theme (@clr/core)|In Queue|Winter 2020 (5.0)
-Vertical nav (@clr/core)|In Queue|Winter 2020 (5.0)
-Pagination component (@clr/core)|In Queue|Winter 2020 (5.0)
-Dropdowns (@clr/core)|In Queue|Unknown
-Migrate @clr/core treeshakeable icons to @clr/angular|In Queue|Winter 2020 (5.0)
-[Reordering datagrid columns](https://github.com/vmware/clarity/issues/1771)|Blocked|Unknown
-[Pin the first column in datagrid](https://github.com/vmware/clarity/issues/1586)|Blocked|Unknown
-
-## Documentation
-Item|Status|ETA
-----|----|----
-Website improvements|In Progress|Unknown
-
-## Next Up
-Item|Type|Estimated Start
-----|----|----
-TBD|TBD|TBD
+Dark theme (@clr/core)|In Progress|Winter 2020 (5.0)
+Dropdowns (@clr/core)|In Progress|Unknown
+Vertical nav (@clr/core)|In Progress|Unknown
+Pagination component (@clr/core)|In Queue|Unknown
 
 ## Notes About Works In Progress
 
