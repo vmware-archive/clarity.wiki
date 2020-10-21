@@ -9,10 +9,12 @@ Item|Status|ETA
 ----|----|----
 Circular progress (@clr/core)|Complete|Winter 2020 (5.0)
 Accordion (@clr/core)|In Progress|Winter 2020 (5.0)
-Dark theme (@clr/core)|In Progress|Winter 2020 (5.0)
-Dropdowns (@clr/core)|In Progress|Unknown
+Dark Theme (@clr/core)|In Progress|Winter 2020 (5.0)
+Generic overlay (@clr/core)|In Progress|Winter 2020 (5.0)
 Vertical nav (@clr/core)|In Progress|Unknown
-Pagination component (@clr/core)|In Queue|Unknown
+Pagination component (@clr/core)|In Progress|Unknown
+Card (@clr/core)|In Progress|Unknown
+Dropdown menus (@clr/core)|In Progress|Spring 2021 (6.0)
 
 ## Notes About Works In Progress
 
