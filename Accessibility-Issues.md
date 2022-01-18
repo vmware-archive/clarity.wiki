@@ -1,0 +1,5 @@
+Clarity is managed by a team at VMware, and we work closely with our internal accessibility experts to triage and track accessibility issues. 
+
+If you are part of VMware, please do not submit a bug report to Clarity. Instead, please make sure that your issue is linked to a Clarity issue and work with your accessibility partner if you have questions. This helps us see the related issues across the organization. If you have other questions, please use our Slack support channel #clarity-support instead of filing issues or discussions here. It is hard to track which issues in GitHub are related to products due to anonymity of users.
+
+If you are not part of VMware and have an accessibility issue to raise, please post it as a new bug report and we'll pass it along to our accessibility partners to review.
